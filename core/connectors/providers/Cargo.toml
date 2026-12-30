@@ -49,7 +49,7 @@ tracing.workspace = true
 
 time.workspace = true
 # An IBKR Flex statement is XML.
-quick-xml = "0.42"
+quick-xml = "0.43"
 # IB Gateway / TWS speak the TWS socket API; one long-lived client per gateway.
 ibapi = { version = "2.12", default-features = false, features = ["async"] }
 tokio.workspace = true
